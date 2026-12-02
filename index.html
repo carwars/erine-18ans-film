@@ -14,9 +14,9 @@ main{max-width:1120px;margin:auto;padding:42px 20px 80px;position:relative}heade
 .poster{width:100%;max-height:500px;object-fit:contain;display:block;margin:auto;filter:drop-shadow(0 18px 36px #0009)}.section-title{font-size:clamp(1.35rem,3vw,2rem);font-weight:400;text-align:center;color:var(--gold);margin:50px 0 20px}
 .frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#070609;border:1px solid #aa855d;border-radius:12px;box-shadow:0 16px 60px #0008}
 .frame iframe{display:block;width:100%;height:100%;border:0}
-.help{text-align:center;color:var(--muted);font:400 .86rem/1.6 system-ui,sans-serif;margin:12px auto 0;max-width:660px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid #886d52;display:block}
+.direct-link{text-align:center;margin:12px 0 0;font:400 .88rem/1.6 system-ui,sans-serif}.direct-link a{color:var(--gold);text-underline-offset:3px}.help{text-align:center;color:var(--muted);font:400 .86rem/1.6 system-ui,sans-serif;margin:12px auto 0;max-width:660px}
 footer{text-align:center;border-top:1px solid #7f614766;margin-top:55px;padding-top:27px;color:var(--gold);font-size:clamp(1rem,2.6vw,1.3rem);font-style:italic}
-@media(max-width:700px){main{padding:28px 12px 50px}header{padding-bottom:20px}.section-title{margin-top:34px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.frame{border-radius:6px}.poster{max-height:340px}}
+@media(max-width:700px){main{padding:28px 12px 50px}header{padding-bottom:20px}.section-title{margin-top:34px}.frame{border-radius:6px;aspect-ratio:auto;height:clamp(280px,78vw,440px)}.poster{max-height:340px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -25,14 +25,6 @@ footer{text-align:center;border-top:1px solid #7f614766;margin-top:55px;padding-
 <img class="poster" src="assets/affiche.webp" alt="Affiche souvenir des 18 ans d’Erine, entre enfance et majorité" width="1909" height="1070">
 <section aria-labelledby="film-title"><h2 class="section-title" id="film-title">Le film</h2>
 <div class="frame"><iframe src="https://drive.google.com/file/d/1h4wmnT2xd2PIJ9xTjYLlGUfzwp-dVf21/preview" title="Film des 18 ans d’Erine" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-<p class="help">Lancez la vidéo dans le lecteur. Pour l’agrandir, utilisez sa commande plein écran native, lorsqu’elle est disponible.</p></section>
-<section aria-labelledby="gallery-title"><h2 class="section-title" id="gallery-title">Quelques instants à garder</h2><div class="gallery">
-<img src="assets/carton-1.webp" alt="Hier, aujourd’hui, demain…" loading="lazy" width="1672" height="941">
-<img src="assets/carton-2.webp" alt="Un sourire, une lumière" loading="lazy" width="1672" height="941">
-<img src="assets/carton-3.webp" alt="Des premiers pas aux grands rêves" loading="lazy" width="1672" height="941">
-<img src="assets/carton-4.webp" alt="Des éclats de rire" loading="lazy" width="1672" height="941">
-<img src="assets/carton-5.webp" alt="18 années, mille instants inoubliables" loading="lazy" width="1672" height="941">
-<img src="assets/carton-6.webp" alt="Erine — Le plus beau reste à écrire" loading="lazy" width="1672" height="941">
-</div></section>
+<p class="help">Lancez la vidéo dans le lecteur. Le plein écran reste accessible depuis ses commandes natives.</p><p class="direct-link"><a href="https://drive.google.com/file/d/1h4wmnT2xd2PIJ9xTjYLlGUfzwp-dVf21/view" target="_blank" rel="noopener noreferrer">Si l’image est coupée sur téléphone, ouvrir directement le film</a></p></section>
 <footer>Hier, aujourd’hui, demain… Le plus beau reste à écrire.</footer>
 </main></body></html>
